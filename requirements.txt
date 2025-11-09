@@ -1,0 +1,21 @@
+# Selenium - for browser automation
+selenium==4.15.2
+
+# WebDriver Manager - automatically manages ChromeDriver
+webdriver-manager==4.0.1
+
+# Requests - for downloading images and API calls
+requests==2.31.0
+
+# Deep Translator - free translation API (no API key needed!)
+deep-translator==1.11.4
+
+# Python Dotenv - for environment variables
+python-dotenv==1.0.0
+
+# Pillow - for image processing (optional)
+Pillow==10.1.0
+
+# BrowserStack Local - for BrowserStack integration
+browserstack-local==1.2.8
+
