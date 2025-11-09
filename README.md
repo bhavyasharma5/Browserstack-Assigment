@@ -243,7 +243,7 @@ pip install --upgrade webdriver-manager
 
 ## 📸 Submission Links
 
-- **GitHub Repository:** <will-be-added-after-push>
+- **GitHub Repository:** https://github.com/bhavyasharma5/Browserstack-Assigment
 - **BrowserStack Build:** [View Public Build](https://automate.browserstack.com/projects/El+Pais+Scraper/builds/Opinion+Section+Scraper/4?tab=tests&testListView=flat&public_token=483c29efde4725d9fbdf9d3e2b6d3539dc35c3c2dd990755376e6052843964c9)
 - **Build Screenshot:** [Google Drive Link](https://drive.google.com/file/d/1Vc4zUXUwRpIFuvG_Yl1WRhycjUUF0tYP/view?usp=sharing)
 
